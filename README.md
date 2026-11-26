@@ -182,7 +182,7 @@ Taxi_Route_Optimization_RL/
 
 ```bash
 git clone https://github.com/ranasingheswetha1234/Taxi_Route_Optimization_RL.git
-
+```
 ### 2. Navigate to the Project Directory
 
 cd Taxi_Route_Optimization_RL
