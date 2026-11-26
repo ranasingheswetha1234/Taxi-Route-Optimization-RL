@@ -57,12 +57,13 @@ $$
 
 Where:
 
-- \(s\) = Current state.
-- \(a\) = Selected action.
-- \(r\) = Reward received.
-- \(s'\) = Next state.
-- \(\alpha\) = Learning rate.
-- \(\gamma\) = Discount factor.
+- $s$ = Current state.
+- $a$ = Selected action.
+- $r$ = Reward received.
+- $s'$ = Next state.
+- $\alpha$ = Learning rate.
+- $\gamma$ = Discount factor.
+- $a'$ = Possible action in the next state.
 
 ## Training Configuration
 
