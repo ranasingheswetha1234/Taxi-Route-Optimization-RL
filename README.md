@@ -51,9 +51,9 @@ The agent follows an epsilon-greedy strategy:
 
 During training, the agent updates its Q-values using the Q-learning update rule:
 
-\[
-Q(s,a) \leftarrow Q(s,a) + \alpha [r + \gamma \max Q(s',a') - Q(s,a)]
-\]
+$$
+Q(s,a) \leftarrow Q(s,a) + \alpha [r + \gamma \max_{a'} Q(s',a') - Q(s,a)]
+$$
 
 Where:
 
